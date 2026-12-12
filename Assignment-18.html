@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 style="color: white; background-color: blue; width: 100%; height: 80px;" align="center">ABC College Admission 2026</h1>
+    </header>
+    <h2 align="center">Course and Fees</h2>
+    <table border="1" cellspacing="0" cellpadding="10" align="center" style="width: 40%;">
+        <caption>Available Courses</caption>
+        <tr style="background-color: lightgray;">
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+        </tr>
+        <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>&#8377;80,000</td>
+        </tr>
+        <tr>
+            <td>B.Tech ECE</td>
+            <td>60</td>
+            <td>&#8377;45,000</td>
+        </tr>
+    </table>
+    <fieldset style="width: 40%; margin: auto; margin-top: 20px;">
+        <legend>Admission Form</legend>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="course">Course:</label><br>
+            <select id="course" name="course" required><br>
+                <option value="">Select a course</option>
+                <option value="cse">B.Tech CSE</option>
+                <option value="ece">B.Tech ECE</option>
+            </select><br><br>
+            <label for="char">Statement:</label><br>
+            <textarea id="char" name="char" rows="4" cols="50"></textarea><br><br>
+            <button type="submit">Apply</button>
+            
+        </form>
+    </fieldset>
+    <p align="center" style="margin-top: 20px; background-color: blue; padding: 10px; color: white;">&copy; 2026 ABC College.</p>
+</body>
+</html>
