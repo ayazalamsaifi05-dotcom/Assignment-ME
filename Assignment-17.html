@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <form>
+            <label for="name"></label>
+            <input type="text" name="name" id="name" placeholder="Full Name" required>
+            <br><br>
+            <label for="email"></label>
+            <input type="email" name="email" id="email" placeholder="you@college.edu" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+            <br><br>
+            <label for="tel"></label>
+            <input type="tel" name="tel" id="tel" placeholder="10-digits mobile" pattern="[0-9]{10}" maxlength="10" minlength="10" required>
+            <br><br>
+            <label for="char"></label>
+            <input type="text" name="char" id="char" placeholder="Min 6 Characters" pattern="[A-Za-z]{6,}" maxlength="20" minlength="6" required>
+            <br><br>
+            <label for="age"></label>
+            <input type="number" name="age" id="age" placeholder="Age (17-30)" min="17" max="30" required><br><br>
+            <button type="submit">Register</button>
+        </form>
+    </fieldset>
+</body>
+</html>
